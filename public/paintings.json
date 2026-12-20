@@ -1,0 +1,39 @@
+
+[
+  {
+    "id": 1,
+    "title": "Нічна тераса кафе",
+    "year": 1888,
+    "author": "Вінсент ван Гог",
+    "size": "81 × 65,5 см",
+    "location": "Музей Крьоллер-Мюллер, Нідерланди",
+    "image": "/src/assets/cafe-terrace.jpeg"
+  },
+  {
+    "id": 2,
+    "title": "Їдці картоплі",
+    "year": 1885,
+    "author": "Вінсент ван Гог",
+    "size": "82 × 114 см",
+    "location": "Музей Ван Гога, Амстердам",
+    "image": "/src/assets/potato-eaters.jpeg"
+  },
+  {
+    "id": 3,
+    "title": "Дівчина з перловою сережкою",
+    "year": 1665,
+    "author": "Ян Вермер",
+    "size": "44,5 × 39 см",
+    "location": "Мауріцгейс, Гаага",
+    "image": "/src/assets/girl-pearl.webp"
+  },
+  {
+    "id": 4,
+    "title": "Жовтий — червоний — синій",
+    "year": 1925,
+    "author": "Василь Кандинський",
+    "size": "127 × 200,5 см",
+    "location": "Центр Помпіду, Париж",
+    "image": "/src/assets/ywllow-red-blue.jpeg"
+  }
+]
